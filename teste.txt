@@ -1,0 +1,4 @@
+create a file called tests.md in the folder @.claude/rules/ and link it in the @.claude/CLAUDE.md file. Write in english and give some examples, the
+  idea of this file is contain test rules, starting by: all the code should be covered by automated tests(this is a critical rule and cannot be
+  ignored), the coverage percentage should be at least 80%, focus on the most critical aspects, follow the test FIRST principle which means the
+  following:
